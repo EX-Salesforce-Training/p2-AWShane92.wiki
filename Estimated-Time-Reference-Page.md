@@ -6,11 +6,10 @@ m - minute(s)
 h - hour(s)
 d - day(s)
 
-1 - 30m\n
-2 - 1h\n
-3 - 5h\n
-5 - 12h\n
-8 - 1d\n
-13 - 2d\n
-21 - 7d\n
-
+1 - 30m<br/>
+2 - 1h<br/>
+3 - 5h<br/>
+5 - 12h<br/>
+8 - 1d<br/>
+13 - 2d<br/>
+21 - 7d<br/>
